@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: phonelab-dz-downloader
+    env: docker
+    plan: free
+    healthCheckPath: /health
